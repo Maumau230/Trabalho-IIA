@@ -1,0 +1,6 @@
+cmake-build-*/
+build/
+figuras_relatorio/
+__pycache__/
+*.o
+*.obj
